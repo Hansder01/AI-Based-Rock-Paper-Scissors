@@ -76,8 +76,8 @@ AI Plays: Scissors (to beat Paper)
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/rock-paper-scissors-ai.git
-cd rock-paper-scissors-ai
+git clone https://github.com/Hansder01/AI-Based-Rock-Paper-Scissors
+cd AI-Based-Rock-Paper-Scissors
 ```
 
 ### 2️⃣ Install Dependencies
